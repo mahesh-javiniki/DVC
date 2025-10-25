@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = H:\complete data science\machine learning\MLOps\practice\dvc data
